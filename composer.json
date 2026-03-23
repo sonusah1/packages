@@ -1,0 +1,19 @@
+{
+    "name": "vianet/events",
+    "description": "This is pratice package",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Vianet\\Events\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Roshan Sah",
+            "email": "roshansah@codebright.com.np"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
